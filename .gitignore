@@ -1,0 +1,50 @@
+# ==========================================
+# BookRentalPjt (STS3 / Maven / Spring MVC)
+# ==========================================
+
+# ---- Maven 빌드 결과물 (STS가 자동으로 다시 만듦) ----
+target/
+*.class
+*.war
+*.jar
+*.ear
+
+# ---- 로그 ----
+*.log
+logs/
+
+# ---- Eclipse / STS 작업공간 데이터 ----
+.metadata/
+Servers/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.recommenders/
+.loadpath
+local.properties
+
+# ---- Eclipse 프로젝트 설정 ----
+# .project, .classpath, .settings/, .springBeans 는 STS에서
+# "Existing Projects into Workspace"로 바로 불러오려면 필요하므로 올립니다.
+# Maven으로만 불러올 경우 아래 주석(#)을 지우면 제외됩니다.
+# .project
+# .classpath
+# .settings/
+# .springBeans
+
+# ---- 다른 IDE ----
+.idea/
+*.iml
+.vscode/
+
+# ---- 운영체제 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 비밀 정보 (DB 비밀번호 등을 별도 파일로 둘 경우) ----
+*.env
+.env
