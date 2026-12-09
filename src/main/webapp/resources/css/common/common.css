@@ -13,16 +13,16 @@ a {
 	color: #2e2e2e;
 }
 
-input[type='text'], 
-input[type='password'], 
-input[type='email'], 
+input[type='text'],
+input[type='password'],
+input[type='email'],
 input[type='number'] {
 	border: 1px solid #dadada;
 	border-radius: 5px;
 	padding: 10px;
 }
 
-input[type='button'], 
+input[type='button'],
 input[type='reset'] {
 	padding: 10px;
 	border: 1px solid #dadada;
