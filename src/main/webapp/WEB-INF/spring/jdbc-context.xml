@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+       <!-- HikariCP -->
+       <bean 
+       		id="dataSource"
+       		class="com.zaxxer.hikari.HikariDataSource"
+       		destroy-method="close">
+       		
+       		<!-- MySQL 연결 정보 -->
+       		<property 
+       			name="driverClassName" 
+       			value="com.mysql.cj.jdbc.Driver" />
+       		<property 
+       			name="jdbcUrl" 
+       			value="jdbc:mysql://127.0.0.1:3306/db_library" />
+       		<property 
+       			name="username" 
+       			value="root" />
+			<property 
+       			name="password" 
+       			value="1234" />     
+       			
+       		<!-- Connection pool 설정 -->
+       		<!-- maximumPoolSize : 최대 커넥션 개수 -->
+       		<property 
+       			name="maximumPoolSize" 
+       			value="20" />
+       		<!-- minimumIdle : 최소 유휴 커넥션 개수 -->
+       		<property 
+       			name="minimumIdle" 
+       			value="5" />
+       			
+       		<!-- Connection 설정 -->
+       		<property 
+       			name="connectionTimeout" 
+       			value="30000"/>
+       		<property 
+       			name="idleTimeout" 
+       			value="60000"/>
+       		<property 
+       			name="maxLifetime" 
+       			value="1800000"/>	
+       			
+       </bean>
+       
+       <!-- JDBC Template -->
+       <bean 
+       		id="jdbcTemplate" 
+       		class="org.springframework.jdbc.core.JdbcTemplate">
+       		
+       		<property name="dataSource" ref="dataSource" />
+       		
+       </bean>
+       
+</beans>

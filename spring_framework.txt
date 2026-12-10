@@ -1,0 +1,82 @@
+spring frame - java 응용프로그램을 쉽게 만들기위함
+
+java 응용프로그램 - 웹, 시스템, 게임, 데스크탑app, ERP, CRM ....
+
+프레임워크 : 어떤 일을 효율적이고 체계적으로 수행할 수 있도록 미리 만들어 놓은 기분 구조나 작업틀
+
+VMWare - 세계적으로 유명한 가상화 서버(클라우드) 구축
+
+spring framework 
+	+ spring core 모듈(부품)
+	+ spring MVC 모듈(부품)
+	+ spring security 모듈(부품) - 인증(Authentication), 인가(Authoriztion)
+	+ spring data 모듈(부품)
+	
+
+---------------------------
+spring legacy(초창기)
+- JDK11 이하 사용가능, STS3(일반적으로 사용, Eclipse copy)
+
+
+spring boot(최근)
+- JDK 17이상 사용가능, Intellij(일반적으로 사용) or STS4
+
+
+
+----------------------------
+spring core
+- DI, IoC 개념
+	- DI : Dependency Injection(의존성 주입)
+	- IoC : Inversion of Control(제어의 역전)
+	
+	
+Spring IoC Container
+
+spring legacy : JDK 11, STS3, 빌드툴(maven)
+spring boot : JDK17, intelliJ 빌드툴(gradle)
+
+spring 모듈 lib를 main 레퍼지토리에서 가져와 로컬 레퍼지토리에 둔다.
+
+Maven Repository -> spring context 코드를 pom.xml dependencies 안에 붙여넣는다.
+
+@Autowired : 멤버필드, 생성자, 메서드 에 사용
+@Resource : 멤버필드, 메서드 에 사용
+@Qualifier
+
+-------------------------------
+
+spring core
+spring context
+spring MVC
+
+spring legacy : jdk 11이하, tomcat 9이하, STS3
+- 현재시점 spring legacy 생성방법
+	- tomcat9, sts(gpt 질문) 설치
+    - 과거에 만들어 놓은 spring legacy 재활용
+	- 한빛아카데미 spring 검색, 자료, 예제 다운로드
+
+spring boot : jdk17이상, tomcat 10 이상, STS4 or intelliJ
+
+
+클라이언트가 브라우저로 요청(spring MVC 구조)
+	-> dispatcherServlet 
+	-> HandlerMapping(요청을 처리할수 있는 컨트롤러를 선택하여 dispatcherServlet에게 전달) 
+	-> handlerAdapter(선택된 컨트롤러중에 requestMapping 선택해서 다시 dispatcherServlet에게 전달) 
+	-> dispatcherServlet가 확인 후 다시 handlerAdapter에게 컨트롤러로 실행 명령
+	-> 컨트롤러가 Dao, Service등으로 작업 진행
+	-> 컨트롤러가 거꾸로 작업결과 model에 주입해서 dispatcherServlet에게 전달
+	-> dispatcherServlet가 viewResolver에게 결과를 주고 적합한 view를 선택하도록 명령
+	-> viewResolver가 view에 model을 적용시켜 dispatcherServlet에게 다시 전달
+	-> dispatcherServlet가 클라이언트 브라우저에게 출력
+	
+	
+Database 통신 방식
+1. JDBC : 비추천(connection 시 메모리 소모 크다)
+2. JDBC 템플릿
+3. 마이바티스트
+4. JPA
+
+
+pw 암호화
+단방향 : 암호화(0), 복호화(x)
+양방향 : 암호화(0), 복호화(0)
