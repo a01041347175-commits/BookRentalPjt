@@ -21,9 +21,9 @@
 	<section>
 		<div id="section_wrap">
 			<div class="word">
-				<h3>CREATE ACCOUNT FAIL</h3>
+				<h3>CREATE ACCOUNT FAIL!!</h3>
 			</div>
-			
+
 			<div class="others">
 				<a href="<c:url value='/admin/member/createAccountForm'/>">create account</a>
 				<a href="<c:url value='/admin/member/loginForm'/>">login</a>

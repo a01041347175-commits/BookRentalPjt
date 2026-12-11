@@ -6,11 +6,11 @@
        https://www.springframework.org/schema/beans/spring-beans.xsd">
        
        <!-- HikariCP -->
-       <bean 
+       <bean
        		id="dataSource"
-       		class="com.zaxxer.hikari.HikariDataSource"
+       		class="com.zaxxer.hikari.HikariDataSource" 
        		destroy-method="close">
-       		
+       
        		<!-- MySQL 연결 정보 -->
        		<property 
        			name="driverClassName" 
@@ -21,19 +21,19 @@
        		<property 
        			name="username" 
        			value="root" />
-			<property 
+       		<property 
        			name="password" 
-       			value="1234" />     
+       			value="1234" />
        			
        		<!-- Connection pool 설정 -->
        		<!-- maximumPoolSize : 최대 커넥션 개수 -->
        		<property 
        			name="maximumPoolSize" 
-       			value="20" />
+       			value="20"/>
        		<!-- minimumIdle : 최소 유휴 커넥션 개수 -->
        		<property 
        			name="minimumIdle" 
-       			value="5" />
+       			value="5"/>
        			
        		<!-- Connection 설정 -->
        		<property 
@@ -44,17 +44,17 @@
        			value="60000"/>
        		<property 
        			name="maxLifetime" 
-       			value="1800000"/>	
-       			
+       			value="1800000"/>
+       
        </bean>
        
-       <!-- JDBC Template -->
+       <!-- JDBCTempalte -->
        <bean 
-       		id="jdbcTemplate" 
-       		class="org.springframework.jdbc.core.JdbcTemplate">
-       		
-       		<property name="dataSource" ref="dataSource" />
-       		
+	       id="jdbcTemplate" 
+	       class="org.springframework.jdbc.core.JdbcTemplate">
+	       
+	       <property name="dataSource" ref="dataSource"/>
+	       
        </bean>
        
 </beans>
