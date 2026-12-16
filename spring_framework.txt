@@ -80,3 +80,6 @@ Database 통신 방식
 pw 암호화
 단방향 : 암호화(0), 복호화(x)
 양방향 : 암호화(0), 복호화(0)
+
+
+Spring Mail 비번 : aqez ahtl sakh znlf
