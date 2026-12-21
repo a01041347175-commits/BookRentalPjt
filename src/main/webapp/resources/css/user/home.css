@@ -1,0 +1,34 @@
+section {
+	margin: 30px 0;
+	
+}
+
+#section_wrap {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+#section_wrap div.banners div.large_banner {
+	width: 1024px;
+	margin: 0 auto;
+	
+}
+
+#section_wrap div.banners div.small_banners {
+	width: 1024px;
+	margin: 0 auto;
+}
+
+#section_wrap div.banners div.small_banners ul {
+	overflow: hidden;
+}
+
+#section_wrap div.banners div.small_banners ul li {
+	width: 250px;
+	margin-right: 8px;
+	float: left;
+}
+
+#section_wrap div.banners div.small_banners ul li:last-child {
+	margin-right: 0px;
+}

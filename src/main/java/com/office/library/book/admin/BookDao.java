@@ -217,4 +217,47 @@ public class BookDao {
 				
 		return result;
 	}
+
+	public int deleteBookByBNo(int b_no) {
+		System.out.println(CLASS_NAME.concat("deleteBookByBNo()"));
+		
+		String sql = "delete from tbl_book "
+					+ "where b_no = ?";
+		
+		int result = -1;
+		
+		try {
+			result = jdbcTemplate.update(sql, b_no);
+						
+		} catch (Exception e) {
+			e.printStackTrace();
+			
+		}
+		
+		return result;
+		
+	}
+	
+	
+
+	public List<BookDto> selectAllBooks() {
+		System.out.println(CLASS_NAME.concat("selectAllBooks()"));
+		
+		String sql = "select * from tbl_book "
+					 + "order by b_reg_date desc";
+		
+		List<BookDto> bookDtos = new ArrayList<BookDto>();
+		
+		try {
+			RowMapper<BookDto> rowMapper = BeanPropertyRowMapper.newInstance(BookDto.class);			
+			bookDtos = jdbcTemplate.query(sql, rowMapper);
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+			
+		}
+		
+		return bookDtos;
+	}
+	
 }

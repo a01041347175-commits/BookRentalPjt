@@ -1,0 +1,49 @@
+nav {
+	margin: 15px 0;
+}
+
+#nav_wrap {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+#nav_wrap div.menu {
+	border-bottom: 1px solid #d9d9d9;
+}
+
+#nav_wrap div.menu ul {
+	overflow: hidden;
+}
+
+#nav_wrap div.menu ul li {
+	float: right;
+	margin-right: 5px;
+	margin-left: 30px; 
+}
+
+#nav_wrap div.search {
+	height: 70px;
+	line-height: 70px;
+	text-align: center;
+	border-bottom: 1px solid #d9d9d9;
+}
+
+#nav_wrap div.search input[type="text"] {
+	width: 300px;
+	padding: 10px;
+	border: 1px solid #adadad;
+	border-radius: 5px;
+}
+
+#nav_wrap div.search input[type="button"] {
+	width: 80px;
+	padding: 10px;
+	border: 1px solid #adadad;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+#nav_wrap div.search input[type="button"]:hover {
+	background-color: #e0e0e0;
+}
+
