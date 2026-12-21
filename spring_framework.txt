@@ -86,3 +86,10 @@ Spring Mail 비번 : aqez ahtl sakh znlf
 
 aws?
 
+DB
+table
+index
+view
+trigger
+
+flask vs fastAPI
