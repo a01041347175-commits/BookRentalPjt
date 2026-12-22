@@ -98,3 +98,7 @@ https://claude.ai/artifact/HWketc7yNCfRRPG1xLdcnJ
 (프로그램 시각화)
 
 blueprint(flask)
+
+spring lombok
+
+boilerplate code

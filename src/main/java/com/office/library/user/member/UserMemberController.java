@@ -52,6 +52,14 @@ public class UserMemberController {
 	/*
 	 * 로그인 양식
 	 */
+	@GetMapping("/loginForm")
+	public String loginForm() {
+		System.out.println(CLASS_NAME.concat("loginForm()"));
+		
+		String nextPage = "user/member/login_form";
+		
+		return nextPage;
+	}
 	
 	/*
 	 * 로그인 확인
