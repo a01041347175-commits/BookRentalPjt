@@ -1,6 +1,5 @@
 section {
 	margin: 30px 0;
-	
 }
 
 #section_wrap {
@@ -11,7 +10,6 @@ section {
 #section_wrap div.banners div.large_banner {
 	width: 1024px;
 	margin: 0 auto;
-	
 }
 
 #section_wrap div.banners div.small_banners {
@@ -32,3 +30,15 @@ section {
 #section_wrap div.banners div.small_banners ul li:last-child {
 	margin-right: 0px;
 }
+
+
+
+
+
+
+
+
+
+
+
+
