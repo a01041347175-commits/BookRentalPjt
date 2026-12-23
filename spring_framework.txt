@@ -102,3 +102,15 @@ blueprint(flask)
 spring lombok
 
 boilerplate code
+
+20261223
+0. 가상 시스템(VirtualBox)
+virtualbox.org -> download -> 6.1 window 설치 = 윈도우에 가상공간 생성완료(virtualbox)
+-> ubuntu -> desktop (26.04.1 LTS는 집에서)(20버전 https://releases.ubuntu.com/focal/)
+-> desktop 버전 다운 -> vitualbox -> 머신 -> 이름 ubuntu2004_mysql 
+-> 경로지정 -> 가운데 select -> vdi -> 동적 -> 용량 설정
+1. 리눅스 서버 설치
+설정 -> 저장소 -> 
+
+계정 이름 ubuntu2004mysql / 1234
+
