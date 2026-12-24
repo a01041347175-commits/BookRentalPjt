@@ -114,3 +114,19 @@ virtualbox.org -> download -> 6.1 window 설치 = 윈도우에 가상공간 생�
 
 계정 이름 ubuntu2004mysql / 1234
 
+192.168.56.101
+
+리눅스
+sudo apt update
+sudo apt install ssh
+systemctl status ssh
+sudo systemctl start ssh
+
+putty
+ls -l
+ls -al
+cd 다운로드/
+cd ../
+cd /
+cd ~
+

@@ -1,0 +1,3 @@
+- [한국어 기본 응답](korean-language.md) — 모든 응답을 한국어로 작성
+- [웹 프로젝트 스타일(VaccinPjt 기준)](web-project-style-vaccinpjt.md) — 새 JSP/Servlet 프로젝트는 VaccinPjt 구조·명명 그대로, 미학습 기술 금지
+- [가능 여부만 물으면 대답만](answer-feasibility-only.md) — "가능한가?" 질문엔 만들지 말고 답만
